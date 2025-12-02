@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Love Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="background">
+        <div class="stars"></div>
+        <div class="floating-hearts"></div>
+    </div>
+
+    <header class="header">
+        <h1>💕 Love Calculator</h1>
+        <p>Calculate with Love & Science</p>
+    </header>
+
+    <main class="container">
+        <div class="calculator">
+            <div class="display-container">
+                <input type="text" class="display" id="display" readonly placeholder="0">
+                <div class="display-label">Result</div>
+            </div>
+
+            <div class="buttons-grid">
+                <!-- Row 1: Scientific Functions -->
+                <button class="btn sci-btn" data-action="sin">sin</button>
+                <button class="btn sci-btn" data-action="cos">cos</button>
+                <button class="btn sci-btn" data-action="tan">tan</button>
+                <button class="btn sci-btn" data-action="log">log</button>
+
+                <!-- Row 2: More Functions -->
+                <button class="btn sci-btn" data-action="ln">ln</button>
+                <button class="btn sci-btn" data-action="sqrt">√</button>
+                <button class="btn sci-btn" data-action="pi">π</button>
+                <button class="btn sci-btn" data-action="reciprocal">1/x</button>
+
+                <!-- Row 3: Number Pad -->
+                <button class="btn num-btn" data-number="7">7</button>
+                <button class="btn num-btn" data-number="8">8</button>
+                <button class="btn num-btn" data-number="9">9</button>
+                <button class="btn operator-btn" data-operator="/">÷</button>
+
+                <!-- Row 4: Number Pad -->
+                <button class="btn num-btn" data-number="4">4</button>
+                <button class="btn num-btn" data-number="5">5</button>
+                <button class="btn num-btn" data-number="6">6</button>
+                <button class="btn operator-btn" data-operator="*">×</button>
+
+                <!-- Row 5: Number Pad -->
+                <button class="btn num-btn" data-number="1">1</button>
+                <button class="btn num-btn" data-number="2">2</button>
+                <button class="btn num-btn" data-number="3">3</button>
+                <button class="btn operator-btn" data-operator="-">−</button>
+
+                <!-- Row 6: Number Pad -->
+                <button class="btn num-btn" data-number="0">0</button>
+                <button class="btn num-btn" data-number=".">.</button>
+                <button class="btn operator-btn" data-operator="^">^</button>
+                <button class="btn operator-btn" data-operator="+">+</button>
+
+                <!-- Row 7: Extra Functions -->
+                <button class="btn clear-btn" id="clear">C</button>
+                <button class="btn delete-btn" id="delete">DEL</button>
+                <button class="btn mod-btn" data-operator="%">%</button>
+                <button class="btn equals-btn" id="equals">=</button>
+            </div>
+        </div>
+
+        <div class="info-panel">
+            <h2>Scientific Features</h2>
+            <ul>
+                <li>Trigonometric functions (sin, cos, tan)</li>
+                <li>Logarithmic functions (log, ln)</li>
+                <li>Square root and power operations</li>
+                <li>Reciprocal and modulo functions</li>
+            </ul>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
